@@ -25,9 +25,6 @@ npm run dev
 
 4. Visit http://localhost:3000/health to verify the server is running
 
-## Development Schedule
-- Tuesdays, Thursdays, Weekends
-
 ## Planned Features
 - [ ] Media upload and storage
 - [ ] Swipe-based media actions (like/dislike/favorite)
